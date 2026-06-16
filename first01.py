@@ -1,6 +1,9 @@
-print("welcome to program")
+n = int(input("Value:"))
+x = input("Unit [meters/inches]:")
 
-int a,b,c
-input("insert Width:",a)
-
-print("a")
+if x == "meters":
+    n = n*39.3700787
+    print(n," inches")
+elif x == "inches":
+    n = n/39.3700787
+    print(n," meters")
